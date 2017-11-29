@@ -1,3 +1,7 @@
-# Flow e Visualstudio code:
+# Flow e VisualStudio code:
 aggiungere al file setting:
  * "javascript.validate.enable": false
+
+# Helper:
+* https://github.com/redux-effects/redux-effects
+* https://youtu.be/Gjiu7Lgdg3s
