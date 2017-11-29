@@ -4,4 +4,4 @@ aggiungere al file setting:
 
 # Helper:
 * https://github.com/redux-effects/redux-effects
-* https://youtu.be/Gjiu7Lgdg3s
+* video base middleware: https://youtu.be/Gjiu7Lgdg3s
